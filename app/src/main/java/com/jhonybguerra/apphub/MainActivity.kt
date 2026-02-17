@@ -21,7 +21,7 @@ class MainActivity : ComponentActivity() {
             AppHubTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     Greeting(
-                        name = "Android",
+                        name = "Android test commit",
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
